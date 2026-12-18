@@ -38,3 +38,7 @@ The repository includes versioned Quran, hadith, morphology, and map assets. Nor
 The app shows attributions in **You → Sources and licences**. Asset terms are in [public/data/licences](public/data/licences). The product and architecture are in [docs/SPEC.md](docs/SPEC.md).
 
 Before public launch, complete the religious content review in SPEC §12. The opt-in audio packs include whole-surah recordings and individual āyāt for all 12 study surahs. You can also import your own recordings for a surah, an āyah, a Qaida drill, or Umrah guidance.
+
+## Licence
+
+The code is MIT licensed: see [LICENSE](LICENSE). Bundled fonts, Quran data, recordings and other third-party content keep their own licences, listed in [public/data/licences](public/data/licences) and in the app under **You → Sources and licences**.
